@@ -1,5 +1,5 @@
 {% set name = "rule-engine" %}
-{% set version = "5.2.4" %}
+{% set version = "5.2.5" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: e9f6e1f68b3bc3e0f2dce4da1c08b4317d214de69cadaf385d2d370c4ab8df9b
+  sha256: a49d8c7a6d9e0cda4ad877345e355f8538fbf8a628e8949b8ccfbfa663f4cfee
 
 build:
   number: 0
